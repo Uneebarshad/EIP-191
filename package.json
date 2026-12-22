@@ -1,0 +1,16 @@
+{
+  "name": "eip-191",
+  "version": "1.0.0",
+  "description": "EIP-191 signed data assignment using ethers.js: sign a message, recover the signer, and show a changed message fails verification.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "^6.18.0"
+  }
+}
